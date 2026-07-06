@@ -48,7 +48,7 @@
     "lucide-react": "^0.487.0",
     "micro": "^10.0.1",
     "mongoose": "^8.13.2",
-    "next": "^15.2.5",
+    "next": "15.2.8",
     "next-auth": "^4.24.11",
     "nodemailer": "^6.10.1",
     "path": "^0.12.7",
